@@ -1,0 +1,501 @@
+restaurant_id,restaurant_name,restaurant_category,city,restaurant_rating,avg_preparation_time
+R0001,Restaurant_0001,North Indian,Bangalore,4.6,21
+R0002,Restaurant_0002,Burger,Delhi,4.2,17
+R0003,Restaurant_0003,Fast Food,Delhi,3.4,23
+R0004,Restaurant_0004,Biryani,Mumbai,3.8,27
+R0005,Restaurant_0005,Chinese,Mumbai,4.1,29
+R0006,Restaurant_0006,Burger,Delhi,4.7,32
+R0007,Restaurant_0007,Desserts,Mumbai,3.1,14
+R0008,Restaurant_0008,Indian,Delhi,4.2,10
+R0009,Restaurant_0009,Burger,Chennai,4.4,11
+R0010,Restaurant_0010,Indian,Hyderabad,5.0,25
+R0011,Restaurant_0011,North Indian,Delhi,4.6,14
+R0012,Restaurant_0012,Healthy,Delhi,3.6,31
+R0013,Restaurant_0013,Indian,Delhi,4.4,10
+R0014,Restaurant_0014,North Indian,Mumbai,4.5,21
+R0015,Restaurant_0015,Pizza,Mumbai,4.5,28
+R0016,Restaurant_0016,North Indian,Mumbai,4.6,31
+R0017,Restaurant_0017,Fast Food,Mumbai,4.8,26
+R0018,Restaurant_0018,Burger,Chennai,3.2,22
+R0019,Restaurant_0019,South Indian,Delhi,3.2,37
+R0020,Restaurant_0020,Healthy,Chennai,4.6,12
+R0021,Restaurant_0021,Indian,Mumbai,3.5,14
+R0022,Restaurant_0022,Healthy,Chennai,3.1,45
+R0023,Restaurant_0023,Burger,Delhi,3.8,24
+R0024,Restaurant_0024,Burger,Delhi,4.6,26
+R0025,Restaurant_0025,Indian,Mumbai,3.3,38
+R0026,Restaurant_0026,Desserts,Delhi,4.3,13
+R0027,Restaurant_0027,South Indian,Chennai,3.0,41
+R0028,Restaurant_0028,Indian,Bangalore,3.2,13
+R0029,Restaurant_0029,Biryani,Delhi,3.7,22
+R0030,Restaurant_0030,Healthy,Chennai,3.2,29
+R0031,Restaurant_0031,Biryani,Chennai,4.7,27
+R0032,Restaurant_0032,Healthy,Chennai,4.7,21
+R0033,Restaurant_0033,Pizza,Delhi,4.5,34
+R0034,Restaurant_0034,Healthy,Bangalore,3.5,39
+R0035,Restaurant_0035,Burger,Mumbai,4.0,24
+R0036,Restaurant_0036,North Indian,Mumbai,3.4,45
+R0037,Restaurant_0037,Biryani,Delhi,3.6,17
+R0038,Restaurant_0038,Biryani,Delhi,4.0,37
+R0039,Restaurant_0039,Chinese,Hyderabad,4.5,31
+R0040,Restaurant_0040,Healthy,Bangalore,3.2,25
+R0041,Restaurant_0041,South Indian,Chennai,3.6,14
+R0042,Restaurant_0042,Fast Food,Chennai,4.9,43
+R0043,Restaurant_0043,Biryani,Mumbai,3.9,20
+R0044,Restaurant_0044,Healthy,Delhi,4.9,11
+R0045,Restaurant_0045,Burger,Bangalore,5.0,34
+R0046,Restaurant_0046,Fast Food,Mumbai,4.1,34
+R0047,Restaurant_0047,Desserts,Bangalore,3.6,10
+R0048,Restaurant_0048,North Indian,Delhi,4.6,40
+R0049,Restaurant_0049,Healthy,Chennai,3.3,14
+R0050,Restaurant_0050,Pizza,Hyderabad,3.5,13
+R0051,Restaurant_0051,Fast Food,Bangalore,4.6,14
+R0052,Restaurant_0052,Desserts,Chennai,3.9,14
+R0053,Restaurant_0053,Healthy,Bangalore,3.4,25
+R0054,Restaurant_0054,Healthy,Bangalore,4.3,27
+R0055,Restaurant_0055,Fast Food,Bangalore,4.5,26
+R0056,Restaurant_0056,Fast Food,Delhi,3.3,44
+R0057,Restaurant_0057,Fast Food,Mumbai,3.6,27
+R0058,Restaurant_0058,Indian,Bangalore,3.4,13
+R0059,Restaurant_0059,North Indian,Delhi,3.8,40
+R0060,Restaurant_0060,Biryani,Hyderabad,4.5,40
+R0061,Restaurant_0061,Fast Food,Mumbai,4.4,18
+R0062,Restaurant_0062,Fast Food,Delhi,4.3,40
+R0063,Restaurant_0063,Indian,Hyderabad,3.0,14
+R0064,Restaurant_0064,Burger,Mumbai,3.3,45
+R0065,Restaurant_0065,Desserts,Delhi,3.4,25
+R0066,Restaurant_0066,South Indian,Hyderabad,3.5,25
+R0067,Restaurant_0067,Healthy,Delhi,3.3,29
+R0068,Restaurant_0068,Healthy,Hyderabad,3.8,39
+R0069,Restaurant_0069,Fast Food,Bangalore,3.2,35
+R0070,Restaurant_0070,Indian,Bangalore,4.5,40
+R0071,Restaurant_0071,North Indian,Mumbai,4.6,24
+R0072,Restaurant_0072,South Indian,Hyderabad,4.1,29
+R0073,Restaurant_0073,Burger,Bangalore,3.2,44
+R0074,Restaurant_0074,Chinese,Mumbai,4.8,32
+R0075,Restaurant_0075,Burger,Chennai,4.9,34
+R0076,Restaurant_0076,Chinese,Bangalore,3.4,31
+R0077,Restaurant_0077,Indian,Bangalore,4.4,17
+R0078,Restaurant_0078,North Indian,Delhi,4.7,18
+R0079,Restaurant_0079,South Indian,Chennai,4.1,24
+R0080,Restaurant_0080,Chinese,Hyderabad,3.6,29
+R0081,Restaurant_0081,Fast Food,Mumbai,4.0,44
+R0082,Restaurant_0082,Biryani,Chennai,4.0,12
+R0083,Restaurant_0083,Biryani,Hyderabad,3.8,43
+R0084,Restaurant_0084,Fast Food,Bangalore,4.9,43
+R0085,Restaurant_0085,North Indian,Mumbai,4.5,45
+R0086,Restaurant_0086,Pizza,Mumbai,3.5,44
+R0087,Restaurant_0087,Healthy,Chennai,4.2,18
+R0088,Restaurant_0088,Burger,Delhi,4.4,39
+R0089,Restaurant_0089,Chinese,Hyderabad,3.3,35
+R0090,Restaurant_0090,Biryani,Chennai,3.7,21
+R0091,Restaurant_0091,Fast Food,Delhi,4.8,33
+R0092,Restaurant_0092,South Indian,Delhi,4.1,28
+R0093,Restaurant_0093,South Indian,Delhi,3.4,25
+R0094,Restaurant_0094,Chinese,Mumbai,3.2,35
+R0095,Restaurant_0095,Pizza,Hyderabad,4.0,32
+R0096,Restaurant_0096,Desserts,Hyderabad,4.1,42
+R0097,Restaurant_0097,Desserts,Chennai,3.7,39
+R0098,Restaurant_0098,Indian,Bangalore,4.3,32
+R0099,Restaurant_0099,North Indian,Chennai,3.1,19
+R0100,Restaurant_0100,North Indian,Hyderabad,3.3,45
+R0101,Restaurant_0101,Burger,Mumbai,4.1,40
+R0102,Restaurant_0102,Burger,Chennai,3.1,31
+R0103,Restaurant_0103,Desserts,Bangalore,4.8,11
+R0104,Restaurant_0104,Chinese,Chennai,3.3,32
+R0105,Restaurant_0105,Biryani,Delhi,4.3,44
+R0106,Restaurant_0106,Biryani,Bangalore,3.8,41
+R0107,Restaurant_0107,Fast Food,Delhi,3.8,21
+R0108,Restaurant_0108,Chinese,Mumbai,4.5,44
+R0109,Restaurant_0109,Biryani,Hyderabad,4.0,12
+R0110,Restaurant_0110,Pizza,Chennai,4.5,43
+R0111,Restaurant_0111,Healthy,Chennai,4.0,33
+R0112,Restaurant_0112,North Indian,Delhi,4.2,26
+R0113,Restaurant_0113,Pizza,Delhi,4.5,10
+R0114,Restaurant_0114,Biryani,Hyderabad,4.2,17
+R0115,Restaurant_0115,Healthy,Chennai,4.2,24
+R0116,Restaurant_0116,Fast Food,Hyderabad,4.6,34
+R0117,Restaurant_0117,Burger,Delhi,4.9,17
+R0118,Restaurant_0118,Chinese,Delhi,3.8,41
+R0119,Restaurant_0119,Chinese,Bangalore,4.2,22
+R0120,Restaurant_0120,Biryani,Delhi,3.2,24
+R0121,Restaurant_0121,Indian,Delhi,3.7,15
+R0122,Restaurant_0122,Biryani,Hyderabad,3.8,42
+R0123,Restaurant_0123,Burger,Bangalore,4.7,16
+R0124,Restaurant_0124,Burger,Bangalore,4.0,42
+R0125,Restaurant_0125,Fast Food,Chennai,4.5,38
+R0126,Restaurant_0126,Desserts,Mumbai,3.0,41
+R0127,Restaurant_0127,Burger,Chennai,3.9,12
+R0128,Restaurant_0128,Burger,Chennai,4.8,29
+R0129,Restaurant_0129,North Indian,Chennai,3.4,23
+R0130,Restaurant_0130,Pizza,Bangalore,3.1,37
+R0131,Restaurant_0131,North Indian,Hyderabad,3.9,13
+R0132,Restaurant_0132,Biryani,Delhi,4.4,24
+R0133,Restaurant_0133,Burger,Bangalore,3.9,26
+R0134,Restaurant_0134,South Indian,Delhi,3.9,33
+R0135,Restaurant_0135,Healthy,Delhi,4.3,45
+R0136,Restaurant_0136,Biryani,Mumbai,3.5,17
+R0137,Restaurant_0137,Fast Food,Chennai,4.5,12
+R0138,Restaurant_0138,Fast Food,Mumbai,3.3,39
+R0139,Restaurant_0139,Biryani,Chennai,3.8,31
+R0140,Restaurant_0140,Chinese,Bangalore,4.3,42
+R0141,Restaurant_0141,Desserts,Delhi,4.7,34
+R0142,Restaurant_0142,Pizza,Mumbai,4.6,39
+R0143,Restaurant_0143,Desserts,Bangalore,4.4,12
+R0144,Restaurant_0144,Healthy,Bangalore,3.7,13
+R0145,Restaurant_0145,Fast Food,Chennai,3.2,38
+R0146,Restaurant_0146,Fast Food,Delhi,3.4,41
+R0147,Restaurant_0147,Biryani,Chennai,4.7,32
+R0148,Restaurant_0148,Fast Food,Chennai,4.7,28
+R0149,Restaurant_0149,Chinese,Bangalore,4.9,24
+R0150,Restaurant_0150,Desserts,Chennai,3.2,25
+R0151,Restaurant_0151,Fast Food,Hyderabad,4.1,32
+R0152,Restaurant_0152,Indian,Delhi,4.3,10
+R0153,Restaurant_0153,South Indian,Chennai,4.4,28
+R0154,Restaurant_0154,Indian,Chennai,4.3,44
+R0155,Restaurant_0155,Biryani,Mumbai,4.5,39
+R0156,Restaurant_0156,Healthy,Delhi,3.7,26
+R0157,Restaurant_0157,South Indian,Delhi,3.4,35
+R0158,Restaurant_0158,Burger,Chennai,3.4,22
+R0159,Restaurant_0159,Indian,Hyderabad,3.0,31
+R0160,Restaurant_0160,Chinese,Mumbai,3.7,32
+R0161,Restaurant_0161,Pizza,Hyderabad,3.2,42
+R0162,Restaurant_0162,Healthy,Chennai,3.6,36
+R0163,Restaurant_0163,Healthy,Delhi,4.3,44
+R0164,Restaurant_0164,Chinese,Delhi,4.8,21
+R0165,Restaurant_0165,Chinese,Hyderabad,4.7,18
+R0166,Restaurant_0166,Indian,Bangalore,3.5,43
+R0167,Restaurant_0167,South Indian,Chennai,3.3,23
+R0168,Restaurant_0168,Biryani,Delhi,3.4,12
+R0169,Restaurant_0169,Fast Food,Bangalore,4.9,30
+R0170,Restaurant_0170,Healthy,Delhi,4.1,16
+R0171,Restaurant_0171,Indian,Delhi,3.4,42
+R0172,Restaurant_0172,Indian,Bangalore,4.7,44
+R0173,Restaurant_0173,Indian,Hyderabad,3.8,20
+R0174,Restaurant_0174,North Indian,Chennai,4.8,41
+R0175,Restaurant_0175,Desserts,Bangalore,3.5,31
+R0176,Restaurant_0176,Pizza,Bangalore,3.8,28
+R0177,Restaurant_0177,Biryani,Delhi,4.0,45
+R0178,Restaurant_0178,Burger,Bangalore,4.8,20
+R0179,Restaurant_0179,Desserts,Chennai,4.7,22
+R0180,Restaurant_0180,Indian,Hyderabad,4.1,37
+R0181,Restaurant_0181,South Indian,Hyderabad,3.4,24
+R0182,Restaurant_0182,Indian,Hyderabad,3.8,22
+R0183,Restaurant_0183,South Indian,Chennai,5.0,42
+R0184,Restaurant_0184,Chinese,Delhi,4.2,17
+R0185,Restaurant_0185,North Indian,Chennai,4.6,41
+R0186,Restaurant_0186,Healthy,Bangalore,3.9,13
+R0187,Restaurant_0187,Biryani,Mumbai,4.1,27
+R0188,Restaurant_0188,Biryani,Mumbai,3.9,32
+R0189,Restaurant_0189,Burger,Mumbai,4.4,38
+R0190,Restaurant_0190,Fast Food,Hyderabad,4.7,11
+R0191,Restaurant_0191,Burger,Chennai,4.0,22
+R0192,Restaurant_0192,Chinese,Chennai,4.0,25
+R0193,Restaurant_0193,Desserts,Hyderabad,3.7,17
+R0194,Restaurant_0194,Burger,Bangalore,3.4,28
+R0195,Restaurant_0195,Biryani,Mumbai,4.9,41
+R0196,Restaurant_0196,North Indian,Mumbai,3.6,12
+R0197,Restaurant_0197,Chinese,Hyderabad,4.6,41
+R0198,Restaurant_0198,Healthy,Mumbai,4.4,30
+R0199,Restaurant_0199,Burger,Delhi,4.6,34
+R0200,Restaurant_0200,South Indian,Chennai,4.9,26
+R0201,Restaurant_0201,North Indian,Mumbai,4.2,34
+R0202,Restaurant_0202,Pizza,Mumbai,4.8,42
+R0203,Restaurant_0203,Biryani,Delhi,3.3,40
+R0204,Restaurant_0204,Indian,Bangalore,4.3,45
+R0205,Restaurant_0205,Healthy,Bangalore,4.5,32
+R0206,Restaurant_0206,Biryani,Delhi,3.5,34
+R0207,Restaurant_0207,Chinese,Bangalore,4.5,39
+R0208,Restaurant_0208,South Indian,Hyderabad,4.6,22
+R0209,Restaurant_0209,Burger,Delhi,4.7,38
+R0210,Restaurant_0210,Chinese,Chennai,3.6,25
+R0211,Restaurant_0211,North Indian,Chennai,4.4,36
+R0212,Restaurant_0212,South Indian,Chennai,3.6,35
+R0213,Restaurant_0213,Indian,Mumbai,4.5,20
+R0214,Restaurant_0214,Fast Food,Delhi,3.9,12
+R0215,Restaurant_0215,Burger,Delhi,4.2,35
+R0216,Restaurant_0216,Healthy,Bangalore,3.8,43
+R0217,Restaurant_0217,Biryani,Delhi,3.3,42
+R0218,Restaurant_0218,South Indian,Delhi,3.4,24
+R0219,Restaurant_0219,Burger,Bangalore,3.2,11
+R0220,Restaurant_0220,Healthy,Delhi,4.2,37
+R0221,Restaurant_0221,Desserts,Delhi,4.7,29
+R0222,Restaurant_0222,Chinese,Hyderabad,3.0,25
+R0223,Restaurant_0223,Biryani,Bangalore,3.1,13
+R0224,Restaurant_0224,Pizza,Hyderabad,3.9,17
+R0225,Restaurant_0225,Desserts,Mumbai,4.5,29
+R0226,Restaurant_0226,Healthy,Bangalore,3.3,35
+R0227,Restaurant_0227,Desserts,Delhi,3.5,41
+R0228,Restaurant_0228,Burger,Delhi,3.5,22
+R0229,Restaurant_0229,South Indian,Hyderabad,3.8,14
+R0230,Restaurant_0230,Pizza,Hyderabad,3.4,22
+R0231,Restaurant_0231,Fast Food,Mumbai,3.7,20
+R0232,Restaurant_0232,South Indian,Mumbai,4.5,41
+R0233,Restaurant_0233,Fast Food,Delhi,4.2,27
+R0234,Restaurant_0234,Healthy,Chennai,3.2,38
+R0235,Restaurant_0235,Indian,Mumbai,4.3,24
+R0236,Restaurant_0236,South Indian,Delhi,4.0,29
+R0237,Restaurant_0237,Healthy,Mumbai,4.9,45
+R0238,Restaurant_0238,Burger,Bangalore,3.6,14
+R0239,Restaurant_0239,Fast Food,Hyderabad,4.5,42
+R0240,Restaurant_0240,Healthy,Delhi,4.5,27
+R0241,Restaurant_0241,Biryani,Mumbai,3.4,28
+R0242,Restaurant_0242,Fast Food,Hyderabad,4.8,41
+R0243,Restaurant_0243,Burger,Chennai,4.0,31
+R0244,Restaurant_0244,Biryani,Mumbai,4.4,10
+R0245,Restaurant_0245,Healthy,Delhi,3.3,34
+R0246,Restaurant_0246,Desserts,Bangalore,3.5,29
+R0247,Restaurant_0247,North Indian,Hyderabad,4.2,44
+R0248,Restaurant_0248,South Indian,Hyderabad,3.6,15
+R0249,Restaurant_0249,Pizza,Bangalore,4.0,15
+R0250,Restaurant_0250,Burger,Delhi,3.7,12
+R0251,Restaurant_0251,Indian,Chennai,4.3,40
+R0252,Restaurant_0252,Pizza,Bangalore,4.0,44
+R0253,Restaurant_0253,Healthy,Chennai,3.0,24
+R0254,Restaurant_0254,Biryani,Delhi,4.3,26
+R0255,Restaurant_0255,Fast Food,Mumbai,3.8,24
+R0256,Restaurant_0256,Pizza,Mumbai,3.7,14
+R0257,Restaurant_0257,Biryani,Delhi,3.2,31
+R0258,Restaurant_0258,North Indian,Chennai,3.4,20
+R0259,Restaurant_0259,Fast Food,Bangalore,3.4,37
+R0260,Restaurant_0260,South Indian,Delhi,4.9,23
+R0261,Restaurant_0261,Desserts,Delhi,3.9,12
+R0262,Restaurant_0262,North Indian,Mumbai,3.1,20
+R0263,Restaurant_0263,Fast Food,Bangalore,3.3,39
+R0264,Restaurant_0264,North Indian,Mumbai,3.2,14
+R0265,Restaurant_0265,South Indian,Chennai,4.2,31
+R0266,Restaurant_0266,Biryani,Chennai,3.4,22
+R0267,Restaurant_0267,Fast Food,Hyderabad,4.0,30
+R0268,Restaurant_0268,Healthy,Delhi,3.7,34
+R0269,Restaurant_0269,Burger,Bangalore,4.6,30
+R0270,Restaurant_0270,Pizza,Bangalore,3.6,37
+R0271,Restaurant_0271,Desserts,Mumbai,3.9,13
+R0272,Restaurant_0272,Chinese,Mumbai,4.4,38
+R0273,Restaurant_0273,Indian,Bangalore,3.9,44
+R0274,Restaurant_0274,Biryani,Mumbai,4.6,32
+R0275,Restaurant_0275,Burger,Hyderabad,4.3,16
+R0276,Restaurant_0276,Indian,Delhi,3.8,18
+R0277,Restaurant_0277,Chinese,Hyderabad,4.0,32
+R0278,Restaurant_0278,Fast Food,Chennai,4.9,12
+R0279,Restaurant_0279,North Indian,Bangalore,4.3,18
+R0280,Restaurant_0280,Burger,Hyderabad,4.8,13
+R0281,Restaurant_0281,Desserts,Hyderabad,3.4,34
+R0282,Restaurant_0282,South Indian,Mumbai,4.0,15
+R0283,Restaurant_0283,Healthy,Mumbai,4.8,27
+R0284,Restaurant_0284,Pizza,Mumbai,3.6,16
+R0285,Restaurant_0285,North Indian,Chennai,4.9,44
+R0286,Restaurant_0286,Biryani,Hyderabad,3.2,40
+R0287,Restaurant_0287,Indian,Delhi,4.8,41
+R0288,Restaurant_0288,Biryani,Mumbai,3.9,44
+R0289,Restaurant_0289,Biryani,Chennai,3.1,37
+R0290,Restaurant_0290,Burger,Chennai,4.8,14
+R0291,Restaurant_0291,South Indian,Mumbai,3.5,39
+R0292,Restaurant_0292,Indian,Bangalore,3.0,31
+R0293,Restaurant_0293,Indian,Hyderabad,3.3,26
+R0294,Restaurant_0294,Indian,Mumbai,4.3,19
+R0295,Restaurant_0295,Biryani,Delhi,5.0,16
+R0296,Restaurant_0296,Burger,Hyderabad,3.2,13
+R0297,Restaurant_0297,Biryani,Chennai,3.9,36
+R0298,Restaurant_0298,Healthy,Delhi,3.4,16
+R0299,Restaurant_0299,Healthy,Hyderabad,4.5,32
+R0300,Restaurant_0300,Indian,Delhi,3.2,20
+R0301,Restaurant_0301,South Indian,Chennai,3.5,17
+R0302,Restaurant_0302,South Indian,Mumbai,3.4,17
+R0303,Restaurant_0303,Indian,Delhi,4.1,14
+R0304,Restaurant_0304,Fast Food,Mumbai,4.7,16
+R0305,Restaurant_0305,Desserts,Chennai,4.0,31
+R0306,Restaurant_0306,Indian,Chennai,3.1,45
+R0307,Restaurant_0307,Burger,Delhi,4.1,11
+R0308,Restaurant_0308,Burger,Delhi,4.6,33
+R0309,Restaurant_0309,Burger,Chennai,3.3,11
+R0310,Restaurant_0310,Indian,Delhi,3.1,21
+R0311,Restaurant_0311,Burger,Delhi,3.4,35
+R0312,Restaurant_0312,Burger,Delhi,4.5,15
+R0313,Restaurant_0313,Chinese,Delhi,4.2,32
+R0314,Restaurant_0314,Chinese,Hyderabad,4.1,11
+R0315,Restaurant_0315,Pizza,Chennai,3.5,35
+R0316,Restaurant_0316,Fast Food,Chennai,3.7,23
+R0317,Restaurant_0317,North Indian,Bangalore,4.9,27
+R0318,Restaurant_0318,Biryani,Mumbai,3.5,41
+R0319,Restaurant_0319,Burger,Bangalore,4.8,23
+R0320,Restaurant_0320,Pizza,Delhi,4.2,39
+R0321,Restaurant_0321,Healthy,Delhi,3.2,22
+R0322,Restaurant_0322,South Indian,Hyderabad,3.9,40
+R0323,Restaurant_0323,North Indian,Hyderabad,4.9,31
+R0324,Restaurant_0324,Pizza,Hyderabad,3.8,37
+R0325,Restaurant_0325,South Indian,Hyderabad,4.7,28
+R0326,Restaurant_0326,Indian,Hyderabad,3.5,25
+R0327,Restaurant_0327,Fast Food,Hyderabad,4.1,14
+R0328,Restaurant_0328,Chinese,Hyderabad,4.7,11
+R0329,Restaurant_0329,Indian,Hyderabad,4.8,19
+R0330,Restaurant_0330,Indian,Hyderabad,4.0,28
+R0331,Restaurant_0331,Pizza,Chennai,4.3,29
+R0332,Restaurant_0332,Fast Food,Hyderabad,3.0,38
+R0333,Restaurant_0333,Desserts,Mumbai,3.5,34
+R0334,Restaurant_0334,Burger,Hyderabad,3.6,26
+R0335,Restaurant_0335,Fast Food,Delhi,3.2,22
+R0336,Restaurant_0336,Pizza,Delhi,3.6,25
+R0337,Restaurant_0337,South Indian,Hyderabad,3.6,44
+R0338,Restaurant_0338,North Indian,Hyderabad,4.9,45
+R0339,Restaurant_0339,South Indian,Delhi,4.3,12
+R0340,Restaurant_0340,Indian,Mumbai,3.9,18
+R0341,Restaurant_0341,Healthy,Bangalore,5.0,38
+R0342,Restaurant_0342,Healthy,Chennai,3.3,14
+R0343,Restaurant_0343,Healthy,Delhi,4.0,12
+R0344,Restaurant_0344,Fast Food,Hyderabad,4.3,19
+R0345,Restaurant_0345,Desserts,Chennai,3.1,40
+R0346,Restaurant_0346,Desserts,Hyderabad,4.4,20
+R0347,Restaurant_0347,Desserts,Bangalore,3.2,26
+R0348,Restaurant_0348,Fast Food,Bangalore,3.3,17
+R0349,Restaurant_0349,Biryani,Delhi,3.3,11
+R0350,Restaurant_0350,Desserts,Chennai,4.9,13
+R0351,Restaurant_0351,Pizza,Chennai,4.4,25
+R0352,Restaurant_0352,Chinese,Bangalore,4.3,30
+R0353,Restaurant_0353,Biryani,Hyderabad,4.1,14
+R0354,Restaurant_0354,South Indian,Delhi,3.6,44
+R0355,Restaurant_0355,Healthy,Mumbai,4.2,23
+R0356,Restaurant_0356,Biryani,Bangalore,3.8,24
+R0357,Restaurant_0357,Burger,Bangalore,3.3,15
+R0358,Restaurant_0358,Fast Food,Delhi,4.4,25
+R0359,Restaurant_0359,Biryani,Hyderabad,3.3,32
+R0360,Restaurant_0360,Fast Food,Chennai,3.4,40
+R0361,Restaurant_0361,Chinese,Bangalore,4.6,21
+R0362,Restaurant_0362,Indian,Delhi,4.3,28
+R0363,Restaurant_0363,Desserts,Delhi,4.3,21
+R0364,Restaurant_0364,South Indian,Delhi,3.8,22
+R0365,Restaurant_0365,North Indian,Chennai,3.8,11
+R0366,Restaurant_0366,Fast Food,Bangalore,4.4,29
+R0367,Restaurant_0367,Burger,Delhi,4.5,40
+R0368,Restaurant_0368,Pizza,Chennai,4.0,18
+R0369,Restaurant_0369,Indian,Hyderabad,4.9,30
+R0370,Restaurant_0370,Indian,Mumbai,4.9,17
+R0371,Restaurant_0371,Chinese,Bangalore,3.8,38
+R0372,Restaurant_0372,Healthy,Chennai,4.6,28
+R0373,Restaurant_0373,North Indian,Mumbai,4.1,44
+R0374,Restaurant_0374,Healthy,Mumbai,4.0,35
+R0375,Restaurant_0375,South Indian,Chennai,3.1,20
+R0376,Restaurant_0376,Indian,Chennai,4.1,45
+R0377,Restaurant_0377,North Indian,Chennai,4.8,44
+R0378,Restaurant_0378,Chinese,Delhi,4.6,13
+R0379,Restaurant_0379,Healthy,Hyderabad,4.6,12
+R0380,Restaurant_0380,Desserts,Delhi,3.3,21
+R0381,Restaurant_0381,North Indian,Mumbai,3.7,41
+R0382,Restaurant_0382,North Indian,Mumbai,3.5,35
+R0383,Restaurant_0383,Fast Food,Mumbai,3.6,22
+R0384,Restaurant_0384,Desserts,Chennai,4.2,38
+R0385,Restaurant_0385,Biryani,Bangalore,3.7,28
+R0386,Restaurant_0386,North Indian,Delhi,4.1,44
+R0387,Restaurant_0387,Indian,Bangalore,3.9,36
+R0388,Restaurant_0388,Chinese,Hyderabad,3.6,40
+R0389,Restaurant_0389,South Indian,Hyderabad,3.2,12
+R0390,Restaurant_0390,Burger,Delhi,4.8,44
+R0391,Restaurant_0391,Desserts,Mumbai,3.0,33
+R0392,Restaurant_0392,Pizza,Hyderabad,3.0,16
+R0393,Restaurant_0393,Burger,Bangalore,4.7,44
+R0394,Restaurant_0394,Burger,Bangalore,5.0,30
+R0395,Restaurant_0395,Indian,Chennai,4.5,10
+R0396,Restaurant_0396,Healthy,Mumbai,3.0,15
+R0397,Restaurant_0397,Burger,Chennai,3.5,43
+R0398,Restaurant_0398,Chinese,Delhi,4.9,27
+R0399,Restaurant_0399,Burger,Hyderabad,4.6,34
+R0400,Restaurant_0400,Healthy,Chennai,4.1,24
+R0401,Restaurant_0401,Fast Food,Chennai,3.5,41
+R0402,Restaurant_0402,North Indian,Delhi,3.0,27
+R0403,Restaurant_0403,Biryani,Bangalore,3.0,40
+R0404,Restaurant_0404,Indian,Bangalore,4.2,38
+R0405,Restaurant_0405,Fast Food,Delhi,3.0,24
+R0406,Restaurant_0406,Chinese,Bangalore,5.0,32
+R0407,Restaurant_0407,Chinese,Delhi,3.4,20
+R0408,Restaurant_0408,Healthy,Bangalore,4.4,24
+R0409,Restaurant_0409,South Indian,Delhi,3.3,32
+R0410,Restaurant_0410,Indian,Bangalore,4.1,12
+R0411,Restaurant_0411,Indian,Chennai,3.2,28
+R0412,Restaurant_0412,Fast Food,Chennai,4.5,10
+R0413,Restaurant_0413,Burger,Bangalore,4.2,33
+R0414,Restaurant_0414,North Indian,Delhi,3.2,20
+R0415,Restaurant_0415,Burger,Chennai,4.7,39
+R0416,Restaurant_0416,South Indian,Hyderabad,4.1,20
+R0417,Restaurant_0417,Desserts,Bangalore,4.8,10
+R0418,Restaurant_0418,Desserts,Hyderabad,4.8,21
+R0419,Restaurant_0419,Pizza,Hyderabad,4.8,13
+R0420,Restaurant_0420,Fast Food,Mumbai,3.2,34
+R0421,Restaurant_0421,Healthy,Hyderabad,3.2,17
+R0422,Restaurant_0422,South Indian,Hyderabad,5.0,24
+R0423,Restaurant_0423,North Indian,Mumbai,4.0,39
+R0424,Restaurant_0424,Indian,Mumbai,3.5,41
+R0425,Restaurant_0425,Chinese,Mumbai,4.5,44
+R0426,Restaurant_0426,South Indian,Delhi,3.5,30
+R0427,Restaurant_0427,North Indian,Mumbai,4.5,40
+R0428,Restaurant_0428,South Indian,Delhi,4.7,45
+R0429,Restaurant_0429,Burger,Bangalore,4.6,36
+R0430,Restaurant_0430,Pizza,Delhi,3.5,17
+R0431,Restaurant_0431,North Indian,Bangalore,3.8,32
+R0432,Restaurant_0432,Burger,Mumbai,3.8,32
+R0433,Restaurant_0433,Fast Food,Mumbai,4.0,42
+R0434,Restaurant_0434,Chinese,Bangalore,3.3,22
+R0435,Restaurant_0435,Healthy,Chennai,3.9,44
+R0436,Restaurant_0436,Pizza,Delhi,4.0,25
+R0437,Restaurant_0437,North Indian,Hyderabad,4.1,21
+R0438,Restaurant_0438,North Indian,Mumbai,4.6,40
+R0439,Restaurant_0439,Biryani,Delhi,4.0,14
+R0440,Restaurant_0440,Burger,Delhi,3.5,34
+R0441,Restaurant_0441,Indian,Mumbai,4.3,30
+R0442,Restaurant_0442,Fast Food,Bangalore,4.6,12
+R0443,Restaurant_0443,Fast Food,Mumbai,3.6,19
+R0444,Restaurant_0444,North Indian,Delhi,4.3,32
+R0445,Restaurant_0445,Fast Food,Chennai,3.3,26
+R0446,Restaurant_0446,Pizza,Bangalore,3.7,44
+R0447,Restaurant_0447,Healthy,Mumbai,4.8,34
+R0448,Restaurant_0448,Desserts,Hyderabad,4.8,11
+R0449,Restaurant_0449,Healthy,Mumbai,4.2,36
+R0450,Restaurant_0450,Healthy,Delhi,4.4,18
+R0451,Restaurant_0451,Healthy,Delhi,4.7,13
+R0452,Restaurant_0452,Biryani,Hyderabad,4.9,35
+R0453,Restaurant_0453,Indian,Bangalore,4.0,41
+R0454,Restaurant_0454,Desserts,Delhi,4.1,38
+R0455,Restaurant_0455,Desserts,Bangalore,3.8,31
+R0456,Restaurant_0456,Healthy,Bangalore,3.1,22
+R0457,Restaurant_0457,Desserts,Mumbai,3.8,32
+R0458,Restaurant_0458,North Indian,Bangalore,4.6,40
+R0459,Restaurant_0459,Pizza,Delhi,4.6,45
+R0460,Restaurant_0460,Indian,Delhi,4.8,40
+R0461,Restaurant_0461,Fast Food,Chennai,3.1,24
+R0462,Restaurant_0462,Pizza,Bangalore,4.1,23
+R0463,Restaurant_0463,North Indian,Chennai,3.2,44
+R0464,Restaurant_0464,Biryani,Mumbai,3.4,33
+R0465,Restaurant_0465,Indian,Chennai,4.8,39
+R0466,Restaurant_0466,Biryani,Bangalore,4.0,39
+R0467,Restaurant_0467,South Indian,Delhi,4.5,36
+R0468,Restaurant_0468,Chinese,Mumbai,3.1,23
+R0469,Restaurant_0469,Biryani,Bangalore,3.8,20
+R0470,Restaurant_0470,Burger,Mumbai,4.3,35
+R0471,Restaurant_0471,Chinese,Hyderabad,3.3,30
+R0472,Restaurant_0472,Healthy,Bangalore,3.7,18
+R0473,Restaurant_0473,Healthy,Hyderabad,3.1,10
+R0474,Restaurant_0474,Pizza,Chennai,4.3,15
+R0475,Restaurant_0475,North Indian,Bangalore,4.9,10
+R0476,Restaurant_0476,Desserts,Hyderabad,4.7,31
+R0477,Restaurant_0477,Chinese,Delhi,4.9,22
+R0478,Restaurant_0478,Fast Food,Chennai,4.7,40
+R0479,Restaurant_0479,Indian,Bangalore,4.7,24
+R0480,Restaurant_0480,South Indian,Bangalore,4.2,11
+R0481,Restaurant_0481,North Indian,Delhi,4.0,40
+R0482,Restaurant_0482,North Indian,Delhi,3.8,35
+R0483,Restaurant_0483,South Indian,Hyderabad,4.6,11
+R0484,Restaurant_0484,Fast Food,Hyderabad,3.4,20
+R0485,Restaurant_0485,Biryani,Hyderabad,3.1,42
+R0486,Restaurant_0486,Fast Food,Mumbai,4.9,27
+R0487,Restaurant_0487,Fast Food,Chennai,3.0,30
+R0488,Restaurant_0488,Chinese,Bangalore,5.0,40
+R0489,Restaurant_0489,Burger,Chennai,4.5,35
+R0490,Restaurant_0490,Indian,Delhi,3.7,39
+R0491,Restaurant_0491,North Indian,Chennai,4.4,30
+R0492,Restaurant_0492,Pizza,Chennai,4.6,25
+R0493,Restaurant_0493,Desserts,Hyderabad,3.5,16
+R0494,Restaurant_0494,Fast Food,Delhi,4.5,31
+R0495,Restaurant_0495,South Indian,Chennai,4.6,16
+R0496,Restaurant_0496,Fast Food,Bangalore,3.5,11
+R0497,Restaurant_0497,South Indian,Hyderabad,3.1,23
+R0498,Restaurant_0498,Indian,Chennai,3.4,17
+R0499,Restaurant_0499,Healthy,Delhi,3.4,38
+R0500,Restaurant_0500,Indian,Bangalore,3.1,16
