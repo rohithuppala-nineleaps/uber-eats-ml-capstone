@@ -509,107 +509,300 @@ def generate_deliveries(orders):
 # ============================================================
 # 6. REVIEWS
 # ============================================================
+import random
+
+# -----------------------------
+# POSITIVE REVIEW COMPONENTS
+# -----------------------------
+
+positive_openings = [
+    "Really enjoyed",
+    "Absolutely loved",
+    "Very happy with",
+    "Had a great experience with",
+    "Really liked",
+    "Was impressed by",
+    "Thoroughly enjoyed",
+    "Very satisfied with",
+    "Had a wonderful experience with",
+    "Was pleasantly surprised by"
+]
+
+positive_food = [
+    "the delicious food",
+    "the fresh meal",
+    "the tasty dishes",
+    "the excellent food",
+    "the flavorful meal",
+    "the perfectly prepared food",
+    "the quality of the food",
+    "the well-prepared meal",
+    "the tasty order",
+    "the delicious dishes"
+]
+
+positive_service = [
+    "the service was excellent",
+    "the staff were very helpful",
+    "the service was quick",
+    "the staff were friendly",
+    "the restaurant handled everything well",
+    "the service was impressive",
+    "the staff were professional",
+    "the restaurant provided great service"
+]
+
+positive_delivery = [
+    "the delivery was on time",
+    "my order arrived quickly",
+    "the order arrived earlier than expected",
+    "the delivery was smooth",
+    "everything arrived fresh",
+    "the delivery was faster than expected",
+    "my order arrived without any issues",
+    "the food arrived promptly"
+]
+
+
+# -----------------------------
+# NEUTRAL REVIEW COMPONENTS
+# -----------------------------
+
+neutral_openings = [
+    "The food was",
+    "The meal was",
+    "The overall experience was",
+    "My order was",
+    "The restaurant experience was",
+    "The service was",
+    "The food quality was",
+    "The delivery experience was"
+]
+
+neutral_food = [
+    "decent",
+    "okay",
+    "acceptable",
+    "average",
+    "fair",
+    "reasonable",
+    "satisfactory"
+]
+
+neutral_endings = [
+    "but nothing special",
+    "although it could have been better",
+    "and I had no major complaints",
+    "but it did not stand out",
+    "although the experience was fairly ordinary",
+    "and the overall experience was average",
+    "but there was nothing particularly impressive",
+    "although some improvements would help"
+]
+
+
+# -----------------------------
+# NEGATIVE REVIEW COMPONENTS
+# -----------------------------
+
+negative_openings = [
+    "I was disappointed with",
+    "I was unhappy with",
+    "Very disappointed by",
+    "Had a poor experience with",
+    "I did not enjoy",
+    "I was not satisfied with",
+    "The experience with",
+    "I had a bad experience with",
+    "I was frustrated with"
+]
+
+negative_food = [
+    "the food",
+    "the meal",
+    "the quality of the food",
+    "the dishes",
+    "my order",
+    "the restaurant's food"
+]
+
+negative_problems = [
+    "because it arrived cold",
+    "because the food was not fresh",
+    "because the order was incorrect",
+    "because the meal was poorly prepared",
+    "because the food lacked flavor",
+    "because the order took too long",
+    "because the quality was poor",
+    "because the food was disappointing",
+    "because some items were missing"
+]
+
+negative_service = [
+    "the service was very slow",
+    "the staff were unhelpful",
+    "the service was disappointing",
+    "the delivery was extremely late",
+    "my order was delayed",
+    "the staff were not responsive",
+    "the delivery experience was poor",
+    "the restaurant took too long to respond"
+]
+def generate_positive_review():
+
+    choice = random.randint(1, 5)
+
+    if choice == 1:
+        return (
+            f"{random.choice(positive_openings)} "
+            f"{random.choice(positive_food)}."
+        )
+
+    elif choice == 2:
+        return (
+            f"{random.choice(positive_openings)} "
+            f"{random.choice(positive_food)} and "
+            f"{random.choice(positive_service)}."
+        )
+
+    elif choice == 3:
+        return (
+            f"{random.choice(positive_openings)} "
+            f"{random.choice(positive_food)} and "
+            f"{random.choice(positive_delivery)}."
+        )
+
+    elif choice == 4:
+        return (
+            f"{random.choice(positive_openings)} "
+            f"{random.choice(positive_food)}, "
+            f"{random.choice(positive_service)}, and "
+            f"{random.choice(positive_delivery)}."
+        )
+
+    else:
+        return (
+            f"{random.choice(positive_service)} and "
+            f"{random.choice(positive_delivery)}. "
+            f"{random.choice(positive_openings)} "
+            f"{random.choice(positive_food)}."
+        )
+
+
+def generate_neutral_review():
+
+    return (
+        f"{random.choice(neutral_openings)} "
+        f"{random.choice(neutral_food)}, "
+        f"{random.choice(neutral_endings)}."
+    )
+
+
+def generate_negative_review():
+
+    choice = random.randint(1, 4)
+
+    if choice == 1:
+        return (
+            f"{random.choice(negative_openings)} "
+            f"{random.choice(negative_food)} "
+            f"{random.choice(negative_problems)}."
+        )
+
+    elif choice == 2:
+        return (
+            f"{random.choice(negative_openings)} "
+            f"{random.choice(negative_food)} because "
+            f"{random.choice(negative_service)}."
+        )
+
+    elif choice == 3:
+        return (
+            f"{random.choice(negative_openings)} "
+            f"{random.choice(negative_food)} "
+            f"{random.choice(negative_problems)}, and "
+            f"{random.choice(negative_service)}."
+        )
+
+    else:
+        return (
+            f"{random.choice(negative_service)}. "
+            f"{random.choice(negative_openings)} "
+            f"{random.choice(negative_food)}."
+        )
+
 
 def generate_reviews(orders):
 
-    # Only delivered orders receive reviews
-    delivered_orders = orders[
-        orders["order_status"] == "Delivered"
-    ].copy()
+    review_rows = []
 
-    n_reviews = len(delivered_orders)
+    for i in range(len(orders)):
 
-    review_ids = [
-        f"RV{i:06d}"
-        for i in range(1, n_reviews + 1)
-    ]
+        # -----------------------------
+        # Generate sentiment
+        # -----------------------------
+        sentiment = random.choices(
+            ["Positive", "Neutral", "Negative"],
+            weights=[0.80, 0.10, 0.10]
+        )[0]
 
-    # Generate ratings
-    ratings = np.random.choice(
-        [1, 2, 3, 4, 5],
-        n_reviews,
-        p=[0.04, 0.06, 0.10, 0.30, 0.50]
-    )
+        # -----------------------------
+        # Generate review text
+        # -----------------------------
+        if sentiment == "Positive":
 
-    positive_reviews = [
-        "Excellent food and quick delivery",
-        "Loved the food",
-        "Food was fresh and delicious",
-        "Great service",
-        "Amazing experience",
-        "Very fast delivery",
-        "Really enjoyed the meal",
-        "Highly recommended"
-    ]
+            review_text = generate_positive_review()
 
-    neutral_reviews = [
-        "Food was okay",
-        "Average experience",
-        "The food was decent",
-        "Nothing special",
-        "Delivery was acceptable"
-    ]
+        elif sentiment == "Neutral":
 
-    negative_reviews = [
-        "Food arrived late",
-        "Food was cold",
-        "Very slow delivery",
-        "Order was delayed",
-        "Terrible experience",
-        "Bad service",
-        "Food quality was poor",
-        "Not satisfied with the order"
-    ]
-
-    review_text = []
-
-    for rating in ratings:
-
-        if rating >= 4:
-            review_text.append(
-                np.random.choice(
-                    positive_reviews
-                )
-            )
-
-        elif rating == 3:
-            review_text.append(
-                np.random.choice(
-                    neutral_reviews
-                )
-            )
+            review_text = generate_neutral_review()
 
         else:
-            review_text.append(
-                np.random.choice(
-                    negative_reviews
-                )
-            )
 
-    reviews = pd.DataFrame({
+            review_text = generate_negative_review()
 
-        "review_id": review_ids,
+        # -----------------------------
+        # Generate rating
+        # -----------------------------
+        if sentiment == "Positive":
 
-        "order_id": delivered_orders[
-            "order_id"
-        ].values,
+            rating = random.randint(4, 5)
 
-        "customer_id": delivered_orders[
-            "customer_id"
-        ].values,
+        elif sentiment == "Neutral":
 
-        "rating": ratings,
+            rating = random.randint(3, 4)
 
-        "review_text": review_text
-    })
+        else:
 
-    reviews.to_csv(
+            rating = random.randint(1, 2)
+
+        # -----------------------------
+        # Get existing order
+        # -----------------------------
+        order = orders.iloc[i]
+
+        # -----------------------------
+        # Store review
+        # -----------------------------
+        review_rows.append({
+            "review_id": i + 1,
+            "order_id": order["order_id"],
+            "customer_id": order["customer_id"],
+            "rating": rating,
+            "review_text": review_text,
+            "sentiment": sentiment
+        })
+
+    # Convert list to DataFrame AFTER loop
+    reviews_df = pd.DataFrame(review_rows)
+
+    # Save reviews
+    reviews_df.to_csv(
         f"{DATA_DIR}/reviews.csv",
         index=False
     )
 
-    return reviews
-
+    return reviews_df
 
 # ============================================================
 # 7. PAYMENTS

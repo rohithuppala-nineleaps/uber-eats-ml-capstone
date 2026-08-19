@@ -1,0 +1,377 @@
+P — PERSONA
+
+You are a senior Python data engineer and synthetic data generation expert.
+You are working on an end-to-end food delivery marketplace analytics project
+similar to Uber Eats.
+
+Your code should be beginner-friendly, modular, reproducible, and suitable
+for a machine learning project.
+
+
+T — TASK
+
+Create ONE Python script named:
+
+src/data_generation.py
+
+The script must generate seven related synthetic datasets for an Uber Eats
+Operational & Customer Intelligence System.
+
+The seven datasets are:
+
+1. Customers
+2. Restaurants
+3. Drivers
+4. Orders
+5. Deliveries
+6. Reviews
+7. Payments
+
+The script must generate all seven datasets in one execution and save them
+inside the data/ directory as CSV files.
+
+Use:
+
+- Python
+- Pandas
+- NumPy
+
+Set:
+
+np.random.seed(42)
+
+so the generated data is reproducible.
+
+
+C — CONTEXT
+
+The overall project will perform:
+
+1. Customer and restaurant segmentation
+2. Customer sentiment analysis
+3. Delivery time or tip prediction
+4. Hourly order demand forecasting
+5. Business analysis and recommendations
+
+Therefore, the generated data must contain meaningful relationships
+between variables rather than completely random independent values.
+
+The project structure is:
+
+uber-eats-ml-project/
+│
+├── data/
+├── notebooks/
+├── src/
+│   └── data_generation.py
+├── models/
+├── outputs/
+├── README.md
+├── data_dictionary.md
+└── requirements.txt
+
+
+DATASET 1 — CUSTOMERS
+
+Generate 5,000 customers.
+
+Columns:
+
+customer_id
+age
+gender
+city
+signup_date
+customer_type
+
+Requirements:
+
+- customer_id must be unique.
+- Format: C00001, C00002, ...
+- Age between 18 and 65.
+- Gender: Male, Female, Other.
+- Cities: Hyderabad, Bangalore, Chennai, Mumbai, Delhi.
+- signup_date between 2023-01-01 and 2026-01-01.
+- customer_type:
+  Regular = 60%
+  Premium = 20%
+  Occasional = 20%.
+
+
+DATASET 2 — RESTAURANTS
+
+Generate 500 restaurants.
+
+Columns:
+
+restaurant_id
+restaurant_name
+restaurant_category
+city
+restaurant_rating
+avg_preparation_time
+
+Requirements:
+
+- restaurant_id must be unique.
+- Format: R0001, R0002, ...
+- Categories should include:
+  Biryani, Pizza, Indian, Chinese, Burger,
+  South Indian, North Indian, Desserts,
+  Fast Food, Healthy.
+- Rating between 3.0 and 5.0.
+- Preparation time between 10 and 45 minutes.
+
+
+DATASET 3 — DRIVERS
+
+Generate 1,000 drivers.
+
+Columns:
+
+driver_id
+age
+gender
+city
+driver_rating
+experience_years
+
+Requirements:
+
+- driver_id must be unique.
+- Format: D00001, D00002, ...
+- Age between 21 and 55.
+- Driver rating between 3.5 and 5.0.
+- Experience between 1 and 10 years.
+
+
+DATASET 4 — ORDERS
+
+Generate 50,000 orders.
+
+Columns:
+
+order_id
+customer_id
+restaurant_id
+driver_id
+delivery_id
+order_timestamp
+order_amount
+number_of_items
+tip_amount
+delivery_distance_km
+weather
+traffic_condition
+order_status
+
+Requirements:
+
+- order_id must be unique.
+- Format: O000001, O000002, ...
+- customer_id must reference an existing customer.
+- restaurant_id must reference an existing restaurant.
+- driver_id must reference an existing driver.
+- delivery_id must reference an existing delivery ID.
+- order timestamps should cover 2026-01-01 to 2026-06-30.
+- order amount should contain realistic positive values.
+- number of items should be between 1 and 7.
+- delivery distance should be realistic and positive.
+- weather:
+  Clear, Cloudy, Rain, Heavy Rain.
+- traffic:
+  Low, Medium, High.
+- order status:
+  Delivered, Cancelled, Failed.
+
+Use realistic probabilities for order status, with most orders
+being successfully delivered.
+
+Create realistic relationships:
+
+- Larger delivery distances should generally result in longer delivery times.
+- High traffic should increase delivery time.
+- Rain and heavy rain should increase delivery time.
+- Larger orders can generally have higher tips.
+- Weekend/evening periods should have higher order demand.
+
+
+DATASET 5 — DELIVERIES
+
+Generate one delivery record for each order.
+
+Columns:
+
+delivery_id
+order_id
+driver_id
+pickup_time
+delivery_time
+delivery_time_minutes
+
+Requirements:
+
+- delivery_id must match Orders.delivery_id.
+- order_id must match Orders.order_id.
+- driver_id must match Orders.driver_id.
+- pickup_time should be based on order_timestamp.
+- delivery_time_minutes should depend on:
+  delivery distance
+  traffic
+  weather
+  random variation.
+- Delivery time must not be negative.
+- delivery_time should be calculated from pickup_time +
+  delivery_time_minutes.
+
+
+DATASET 6 — REVIEWS
+
+Generate reviews primarily for delivered orders.
+
+Columns:
+
+review_id
+order_id
+customer_id
+rating
+review_text
+
+Requirements:
+
+- review_id must be unique.
+- order_id must reference an existing order.
+- customer_id must reference the customer who placed that order.
+- rating should be between 1 and 5.
+- Generate realistic review text.
+
+Create positive, neutral and negative reviews.
+
+Examples of positive reviews:
+
+"Excellent food and quick delivery"
+"Loved the food"
+"Food was fresh and delicious"
+"Great service"
+
+Examples of negative reviews:
+
+"Food arrived late"
+"Food was cold"
+"Very slow delivery"
+"Terrible experience"
+
+Review sentiment should have some relationship with rating:
+
+1–2 → mostly negative
+3 → mostly neutral
+4–5 → mostly positive
+
+This dataset will later be used for NLP and sentiment analysis.
+
+
+DATASET 7 — PAYMENTS
+
+Generate one payment record for each order.
+
+Columns:
+
+payment_id
+order_id
+payment_method
+payment_status
+
+Requirements:
+
+- payment_id must be unique.
+- order_id must reference an existing order.
+- payment_method:
+  UPI, Credit Card, Debit Card, Wallet, Cash.
+- payment_status:
+  Successful, Failed, Refunded.
+
+Most payments should be successful.
+
+
+DATA GENERATION ORDER
+
+Generate datasets in this order:
+
+Customers
+↓
+Restaurants
+↓
+Drivers
+↓
+Orders
+↓
+Deliveries
+↓
+Reviews
+↓
+Payments
+
+
+VALIDATION
+
+At the end of the script:
+
+1. Print the shape of every dataset.
+2. Check duplicate primary keys.
+3. Check missing values.
+4. Check foreign-key relationships.
+5. Print sample rows.
+6. Print a final success message.
+
+Foreign-key checks should include:
+
+Orders.customer_id → Customers.customer_id
+Orders.restaurant_id → Restaurants.restaurant_id
+Orders.driver_id → Drivers.driver_id
+Orders.delivery_id → Deliveries.delivery_id
+Deliveries.order_id → Orders.order_id
+Reviews.order_id → Orders.order_id
+Reviews.customer_id → Customers.customer_id
+Payments.order_id → Orders.order_id
+
+
+FILE OUTPUT
+
+Save:
+
+data/customers.csv
+data/restaurants.csv
+data/drivers.csv
+data/orders.csv
+data/deliveries.csv
+data/reviews.csv
+data/payments.csv
+
+
+CODE QUALITY
+
+- Use functions for each dataset.
+- Create a main() function.
+- Use if __name__ == "__main__":
+- Add comments.
+- Avoid unnecessary complexity.
+- Do not use external APIs.
+- Do not download real Uber Eats data.
+- Generate synthetic data locally using Pandas and NumPy.
+- Make sure the script can be run using:
+
+python src/data_generation.py
+
+
+FORMAT
+
+Return:
+
+1. Complete Python code.
+2. Short explanation of the architecture.
+3. Explanation of how the seven datasets are related.
+4. Explanation of the important synthetic relationships.
+5. Instructions for running the script.
+
+Do not generate seven separate Python files.
+Everything must be contained in ONE data_generation.py file.
